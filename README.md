@@ -1,5 +1,8 @@
 # CHILDES Contingency Annotations
 
+## HuggingFace model
+If you would like to use this model to annotate transcripts, you can use our finetuned model checkpoint available at HuggingFace: [ChildCC](https://huggingface.co/afourtassi/ChildC-contingency)
+
 ## Python environment
 
 A python environment can be created using the [environment.yml](environment/environment.yml) file.
